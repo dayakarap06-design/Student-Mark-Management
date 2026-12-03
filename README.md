@@ -1,12 +1,47 @@
-Dashboard 1:https://github.com/user-attachments/assets/5b240e9f-6a51-418e-ae16-96a0ad6e8528
+# Student Mark Management System
 
+## 📌 Project Description
+The **Student Mark Management System** is a web-based application developed using Spring Boot to manage student examination marks efficiently. It allows users to add, view, search, filter, and manage student mark records through a simple and user-friendly interface.
 
-Dashboard 2:https://github.com/user-attachments/assets/de27b407-bbbd-4936-9e37-d74d8c9e62d8
+The system also provides features to identify top scorers and filter student records based on marks and subjects.
 
-Dashboard 3:https://github.com/user-attachments/assets/5353db98-608b-449e-b871-71d0faa6c52b
+## 🚀 Live Demo
+[Click here to view the Student Mark Management System](https://student-mark-management-production.up.railway.app/)
 
-Dashboard 4:https://github.com/user-attachments/assets/a139f65e-acfe-4300-867d-315e5e00dd54
+## ✨ Features
+- Add student mark details.
+- View all student records.
+- Search students by subject.
+- Filter students based on minimum marks.
+- Display top-scoring students.
+- View student grades and examination dates.
+- Delete student mark records.
+- Simple and user-friendly interface.
+- Input validation for student details and marks.
 
-Dashboard 5:https://github.com/user-attachments/assets/602cab50-ab88-4f3a-870c-c8048a2f6f80
+## 🛠️ Technologies Used
+- **Backend:** Java, Spring Boot
+- **Frontend:** HTML, CSS, JavaScript
+- **Database:** [Add your database name]
+- **Deployment:** Railway
 
+## ⚙️ How It Works
+1. Enter the student's name.
+2. Enter the subject name.
+3. Enter the marks obtained (0–100).
+4. Select the examination date.
+5. Save the record.
+6. View, search, filter, or delete student records.
+
+## 🎯 Objective
+The main objective of this project is to simplify student mark management, reduce manual record-keeping, and provide an efficient way to access and manage examination results.
+
+## 🔮 Future Enhancements
+- Student login and authentication.
+- Generate student mark reports.
+- Download results as PDF.
+- Graphical representation of student performance.
+
+## 👨‍💻 Author
+**Dayakara**
 
