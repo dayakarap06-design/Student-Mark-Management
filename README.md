@@ -1,3 +1,4 @@
+<img width="1911" height="953" alt="sb_2" src="https://github.com/user-attachments/assets/65ab1fa6-dfba-429b-874c-6507a3bcf960" />
 # Student Mark Management System
 
 ## 📌 Project Description
@@ -41,4 +42,9 @@ The main objective of this project is to simplify student mark management, reduc
 - Generate student mark reports.
 - Download results as PDF.
 - Graphical representation of student performance.
+
+
+
+<img width="1908" height="971" alt="sb1" src="https://github.com/user-attachments/assets/5d4f213c-d68b-4010-b61a-c2a3444d972f" />
+
 
