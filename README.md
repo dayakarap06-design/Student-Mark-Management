@@ -16,15 +16,77 @@ The system also provides features to identify top scorers and filter student rec
 - Filter students based on minimum marks.
 - Display top-scoring students.
 - View student grades and examination dates.
-- Delete student mark records.
+- Update and delete student mark records.
 - Simple and user-friendly interface.
 - Input validation for student details and marks.
 
 ## 🛠️ Technologies Used
 - **Backend:** Java, Spring Boot
-- **Frontend:** HTML, CSS, JavaScript
-- **Database:** [MySQL]
+- **Frontend:** HTML, CSS, JavaScript, Bootstrap
+- **Database:** MySQL
 - **Deployment:** Railway
+- **Build Tool:** Maven
+
+## 🔗 API Endpoints
+
+**Base URL (Deployed):**
+`https://student-mark-management-production.up.railway.app`
+
+| No. | Operation | HTTP Method | Endpoint |
+|---|---|---|---|
+| 1 | Add Student Mark | POST | `/api/v1/marks` |
+| 2 | Display All Marks | GET | `/api/v1/marks` |
+| 3 | Get Mark By ID | GET | `/api/v1/marks/{studentId}` |
+| 4 | Update Student Mark | PUT | `/api/v1/marks/{studentId}` |
+| 5 | Delete Student Mark | DELETE | `/api/v1/marks/{studentId}` |
+| 6 | Filter by Minimum Marks | GET | `/api/v1/marks/reports/threshold?minMarks=75` |
+| 7 | Search by Subject | GET | `/api/v1/marks/reports/subject?subject=maths` |
+| 8 | Get Top Scorers | GET | `/api/v1/marks/reports/top?limit=3` |
+
+### Sample Request Body (POST / PUT)
+
+```json
+{
+  "studentName": "Asha",
+  "subject": "Maths",
+  "marks": 92,
+  "examDate": "2026-11-10"
+}
+```
+
+### Example API URLs
+
+**Add Student Mark (POST)**
+
+`https://student-mark-management-production.up.railway.app/api/v1/marks`
+
+**Display All Marks (GET)**
+
+`https://student-mark-management-production.up.railway.app/api/v1/marks`
+
+**Get Student By ID (GET)**
+
+`https://student-mark-management-production.up.railway.app/api/v1/marks/1`
+
+**Update Student Mark (PUT)**
+
+`https://student-mark-management-production.up.railway.app/api/v1/marks/1`
+
+**Delete Student Mark (DELETE)**
+
+`https://student-mark-management-production.up.railway.app/api/v1/marks/1`
+
+**Filter by Minimum Marks (GET)**
+
+`https://student-mark-management-production.up.railway.app/api/v1/marks/reports/threshold?minMarks=75`
+
+**Search by Subject (GET)**
+
+`https://student-mark-management-production.up.railway.app/api/v1/marks/reports/subject?subject=maths`
+
+**Get Top Scorers (GET)**
+
+`https://student-mark-management-production.up.railway.app/api/v1/marks/reports/top?limit=3`
 
 ## ⚙️ How It Works
 1. Enter the student's name.
@@ -32,7 +94,7 @@ The system also provides features to identify top scorers and filter student rec
 3. Enter the marks obtained (0–100).
 4. Select the examination date.
 5. Save the record.
-6. View, search, filter, or delete student records.
+6. View, search, filter, update, or delete student records.
 
 ## 🎯 Objective
 The main objective of this project is to simplify student mark management, reduce manual record-keeping, and provide an efficient way to access and manage examination results.
