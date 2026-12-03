@@ -1,0 +1,6 @@
+body { background: #f4f6fb; }
+.app-navbar { background: linear-gradient(90deg, #1e3a8a, #3b82f6); }
+.card { border: 0; border-radius: 12px; }
+.table thead th { white-space: nowrap; }
+.marks-cell { font-weight: 600; }
+.btn-icon { padding: .25rem .5rem; }
