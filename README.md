@@ -22,7 +22,7 @@ The system also provides features to identify top scorers and filter student rec
 ## 🛠️ Technologies Used
 - **Backend:** Java, Spring Boot
 - **Frontend:** HTML, CSS, JavaScript
-- **Database:** [Add your database name]
+- **Database:** [MySQL]
 - **Deployment:** Railway
 
 ## ⚙️ How It Works
@@ -41,7 +41,4 @@ The main objective of this project is to simplify student mark management, reduc
 - Generate student mark reports.
 - Download results as PDF.
 - Graphical representation of student performance.
-
-## 👨‍💻 Author
-**Dayakara**
 
