@@ -1,20 +1,19 @@
-
+DASHBOARD:
 <img width="1908" height="971" alt="sb1" src="https://github.com/user-attachments/assets/5d4f213c-d68b-4010-b61a-c2a3444d972f" />
 
-
+ADD STUDENT:
 <img width="1911" height="953" alt="sb_2" src="https://github.com/user-attachments/assets/df8b8b5d-1243-48e7-bd9a-4a3cac78f220" />
 
 
-
+RECORD DELETE:
 <img width="1881" height="971" alt="sb_3" src="https://github.com/user-attachments/assets/2c2628d2-0f8f-428d-b4e3-abd915566a3e" />
 
 
-
-
+FILTER BY MINIMUM MARKS:
 <img width="1906" height="971" alt="sb4" src="https://github.com/user-attachments/assets/7a8a4c9f-ffb0-410a-86ee-89405c1b8347" />
 
 
-
+SHOW ALL RECORDS:
 <img width="1900" height="963" alt="sb5" src="https://github.com/user-attachments/assets/9196528a-e0b2-44e6-aede-c953eef4a4af" />
 
 
