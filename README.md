@@ -1,20 +1,25 @@
 DASHBOARD:
-<img width="1908" height="971" alt="sb1" src="https://github.com/user-attachments/assets/5d4f213c-d68b-4010-b61a-c2a3444d972f" />
+<img width="1895" height="968" alt="sb-opi" src="https://github.com/user-attachments/assets/34cbd87e-1a4e-48e7-b6e7-b3dcc0b916e5" />
 
 ADD STUDENT:
-<img width="1911" height="953" alt="sb_2" src="https://github.com/user-attachments/assets/df8b8b5d-1243-48e7-bd9a-4a3cac78f220" />
+<img width="1911" height="973" alt="sb-opii" src="https://github.com/user-attachments/assets/074b612c-9060-4ef4-86d6-7c93f13a9f6e" />
 
 
-RECORD DELETE:
-<img width="1881" height="971" alt="sb_3" src="https://github.com/user-attachments/assets/2c2628d2-0f8f-428d-b4e3-abd915566a3e" />
+UPDATE RECORD:
+<img width="1912" height="967" alt="sb-opiv" src="https://github.com/user-attachments/assets/56e41892-2a67-4819-b365-6ed5f4513090" />
 
 
 FILTER BY MINIMUM MARKS:
-<img width="1906" height="971" alt="sb4" src="https://github.com/user-attachments/assets/7a8a4c9f-ffb0-410a-86ee-89405c1b8347" />
+<img width="1918" height="973" alt="sb-opiii" src="https://github.com/user-attachments/assets/ecf99b56-44b4-4dec-b076-97a649b996d2" />
+
+
+DELETE RECORD:
+<img width="1915" height="967" alt="sb-opv" src="https://github.com/user-attachments/assets/473e2193-3675-4eb6-99af-f2bbbf0f5ac2" />
 
 
 SHOW ALL RECORDS:
-<img width="1900" height="963" alt="sb5" src="https://github.com/user-attachments/assets/9196528a-e0b2-44e6-aede-c953eef4a4af" />
+<img width="1893" height="966" alt="sb-opvi" src="https://github.com/user-attachments/assets/48c081d5-22a2-49b6-a8ae-4f4a296530cc" />
+
 
 
 # Student Mark Management System
@@ -27,7 +32,7 @@ The system also provides features to identify top scorers and filter student rec
 
 ## 🚀 Live Demo
 
-[Click here to view the Student Mark Management System](https://student-mark-management-production.up.railway.app/)
+[Click here to view the Student Mark Management System](https://sbstudentmarkmanagement-production.up.railway.app/)
 
 ## ✨ Features
 
@@ -54,7 +59,7 @@ The system also provides features to identify top scorers and filter student rec
 
 ## 🔗 API Endpoints
 
-**Base URL:** `https://student-mark-management-production.up.railway.app`
+**Base URL:** `https://sbstudentmarkmanagement-production.up.railway.app`
 
 | No. | Operation | HTTP Method | Endpoint |
 |---|---|---|---|
@@ -92,6 +97,9 @@ The main objective of this project is to simplify student mark management, reduc
 - Graphical representation of student performance.
 - Admin dashboard for managing student records.
 
+---
+
+**Developed using Java Spring Boot, HTML, CSS, JavaScript, and MySQL.**
 
 
 
